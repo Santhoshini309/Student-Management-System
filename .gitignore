@@ -1,1 +1,11 @@
-
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+build/
+target/
+*.class
+*.log
+.DS_Store
+Thumbs.db
