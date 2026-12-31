@@ -8,6 +8,13 @@ A Java Servlet-based web application for managing student records using JDBC and
 <strong>Java | Servlets | JDBC | MySQL | HTML | Apache Tomcat</strong>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=java" />
+  <img src="https://img.shields.io/badge/Database-MySQL-blue?style=flat-square&logo=mysql" />
+  <img src="https://img.shields.io/badge/Server-Apache%20Tomcat-yellow?style=flat-square&logo=apachetomcat" />
+  <img src="https://img.shields.io/badge/IDE-Eclipse-purple?style=flat-square&logo=eclipseide" />
+</p>
+
 ---
 
 ## About the Project
@@ -17,6 +24,16 @@ The Student Management System is a web-based application developed using Java Se
 It provides an administrator interface to manage student information efficiently through CRUD (Create, Read, Update, Delete) operations.
 
 The application also includes administrator registration, login authentication, session management, profile management, and duplicate record validation.
+
+## Project Highlights
+
+- Complete CRUD operations for student record management.
+- Admin registration and login authentication.
+- Session management using Java Servlet Filters.
+- JDBC-based MySQL database integration.
+- Duplicate record validation.
+- Admin profile and account management.
+- Application developed and tested using Apache Tomcat 9.
 
 ## Features
 
@@ -206,6 +223,22 @@ String password = "YOUR_MYSQL_PASSWORD";
 - Prevented password display in the student list.
 - Added duplicate record validation.
 - Improved account deletion behavior.
+
+## Testing
+
+The application was manually tested to verify its functionality and validate different user scenarios.
+
+### Testing Scenarios
+
+- Admin registration with valid and duplicate details.
+- Login with valid and invalid credentials.
+- Adding student records.
+- Duplicate student record validation.
+- Searching for existing and non-existing students.
+- Updating student information.
+- Deleting student records.
+- Updating and deleting admin profiles.
+- Session-based page access validation.
 
 ## Security Limitations
 
